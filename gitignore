@@ -1,0 +1,18 @@
+# Driver binaries (proprietary - download from siliconmotion.com)
+driver-files/
+*.bin
+*.run
+*.zip
+SMIUSBDisplayManager
+SMIFWLogCapture
+libusb-*.so*
+evdi.tar.gz
+evdi_tar.gz
+
+# Build artifacts
+*.o
+*.ko
+*.mod
+*.mod.c
+*.order
+*.symvers
